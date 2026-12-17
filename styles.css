@@ -1,0 +1,6 @@
+:root{color-scheme:light;font-family:Georgia,'Times New Roman',serif;background:#f6f1e7;color:#2d2a24}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at top,#fff8ea,#f6f1e7 55%,#eadfc9)}
+.card{max-width:680px;width:100%;background:rgba(255,255,255,.72);border:1px solid #d8c9a8;border-radius:28px;padding:clamp(28px,6vw,56px);box-shadow:0 24px 70px rgba(84,65,32,.16);text-align:center}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:.78rem;color:#8a6d35;margin:0 0 14px}
+h1{font-size:clamp(2.2rem,7vw,4rem);line-height:1.05;margin:0 0 18px;font-weight:500}
+p{font-size:1.08rem;line-height:1.65;margin:0}
