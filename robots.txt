@@ -1,4 +1,2 @@
 User-agent: *
-Allow: /
-
-Sitemap: https://maarja-veebileht.vercel.app/sitemap.xml
+Disallow: /
