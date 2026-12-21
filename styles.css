@@ -42,3 +42,9 @@ h3.topic{font-size:1.5rem;color:var(--green-dark);margin:26px 0 12px;font-weight
 .recipe.own{border:2px solid var(--gold-bright);background:linear-gradient(180deg,#fffdf4,#fdf6dd)}
 a.video{display:inline-block;padding:8px 16px;border-radius:999px;background:var(--green);color:#fff;font-weight:700;text-decoration:none}
 a.video:hover,a.video:focus{background:var(--green-dark)}
+.practice{background:linear-gradient(180deg,#fffdf4,#fdf3d8);border:2px solid var(--gold-bright);border-radius:18px;padding:20px;margin:18px 0}
+.practice h3{margin:0 0 6px;font-size:1.45rem;color:var(--green-dark);font-weight:500}
+.practice .origin{font-style:italic;color:var(--gold);margin:0 0 10px}
+.practice ol{margin:0 0 12px;padding-left:1.4em}
+.practice li{margin:0 0 8px}
+@media (max-width:560px){.practice{padding:16px}body{font-size:1.08rem}}
