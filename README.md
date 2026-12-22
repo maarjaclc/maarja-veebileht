@@ -1,3 +1,4 @@
-# :maarja :hiiekivi tee
+# Toitumise taga on saladuste kambri võti — avalik tutvustus
 
-Leht on suletud. Sisu ei ole avalik.
+Avalik tutvustusleht. Täis sisu on ainult Ko-fi liikmetele ega asu selles repositooriumis.
+Leht pidevalt täieneb. Liikmelisus 15 € kuus.

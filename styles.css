@@ -1,1 +1,21 @@
-/* Leht on suletud. */
+* { box-sizing: border-box; }
+body { margin:0; background:#14231a; color:#f3e9cf; font-family:Georgia,serif; line-height:1.6; }
+.hero, main, footer { max-width:860px; margin:0 auto; padding:1.5rem 1.25rem; }
+.hero { text-align:center; padding-top:2.5rem; }
+.langbar { font-size:.95rem; opacity:.9; margin-bottom:1.5rem; }
+.eyebrow { letter-spacing:.08em; opacity:.85; }
+h1 { font-size:clamp(2rem,7vw,3.4rem); font-weight:normal; margin:.3rem 0; }
+.motto { font-size:1.35rem; color:#e8c96a; }
+.growing { font-size:1.25rem; background:#1e3527; border:2px solid #e8c96a; border-radius:16px; padding:1rem 1.2rem; }
+.price { font-size:1.6rem; }
+.join { display:inline-block; background:#e8c96a; color:#14231a; font-size:1.35rem; font-weight:bold; text-decoration:none; padding:1rem 1.8rem; border-radius:999px; margin:.6rem 0; }
+.small { opacity:.85; }
+.card { background:#1a2e21; border:1px solid #33523f; border-radius:18px; padding:1.4rem 1.5rem; margin:1.2rem 0; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1rem; margin:1rem 0; }
+.box { background:#14231a; border-radius:14px; padding:1rem; display:flex; flex-direction:column; gap:.3rem; }
+.box strong { font-size:1.7rem; color:#e8c96a; }
+footer { text-align:center; opacity:.95; }
+.share { color:#e8c96a; margin:0 .4rem; background:none; border:none; font:inherit; cursor:pointer; text-decoration:underline; }
+.counter { font-size:1.5rem; color:#e8c96a; }
+.intro p { font-size:1.12rem; }
+.intro h2 { color:#e8c96a; font-weight:normal; font-size:1.8rem; }
