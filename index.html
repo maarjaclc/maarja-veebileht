@@ -103,5 +103,27 @@
     }
   </script>
   <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+<!-- kulluse-kiht: ainult ?kullus=maarja korral -->
+<script>
+(function(){
+  try{
+    var p=new URLSearchParams(window.location.search);
+    if(p.get('kullus')!=='maarja') return;
+    var d=document.createElement('div');
+    d.id='kulluse-kiht';
+    d.setAttribute('aria-hidden','true');
+    d.innerHTML='<div style="font-size:26px;line-height:1.25">🥣 🐘 🐸 🪙🪙🪙 🛡️ 🧿</div>'
+      +'<div style="font-size:17px;letter-spacing:2px">∞ ॐ ∞</div>'
+      +'<div>Küllus, kliendid ja õnn voolavad siia ✨<br>🛡️ Suur kaitse ∞ ॐ ∞</div>';
+    d.style.cssText='position:fixed;right:10px;bottom:10px;z-index:99999;max-width:190px;'
+      +'background:linear-gradient(160deg,#3a2a05,#6b4e0a);color:#ffe9a8;'
+      +'border:2px solid #d4af37;border-radius:16px;padding:10px 12px;'
+      +'font:600 13px/1.35 Georgia,serif;text-align:center;'
+      +'box-shadow:0 4px 18px rgba(0,0,0,.45);pointer-events:none';
+    document.body.appendChild(d);
+  }catch(e){}
+})();
+</script>
 </body>
 </html>
